@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Papa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Raleway:ital,wght@1,400;1,500&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<audio id="bgAudio" preload="auto" loop></audio>
+
+<!-- ============ LOCK SCREEN ============ -->
+<div class="lock-screen" id="lockScreen">
+  <img src="foto-lock.jpg" alt="" class="lock-photo" id="lockPhoto" onerror="this.style.display='none'; document.getElementById('lockFallback').style.display='block';">
+  <div class="lock-photo-fallback" id="lockFallback" style="display:none;"></div>
+  <div class="lock-overlay"></div>
+
+  <div class="lock-top">
+    <div class="lock-eyebrow"> ────୨ Bedey Giftnya ini ৎ────</div>
+    <div class="lock-title font-display">Papa</div>
+  </div>
+
+  <div class="lock-middle">
+    <div class="lock-dots" id="lockDots">
+      <div class="lock-dot"></div>
+      <div class="lock-dot"></div>
+      <div class="lock-dot"></div>
+      <div class="lock-dot"></div>
+    </div>
+    <div class="lock-hint" id="lockHint">kodenya ulang tahun Papa, hari dan bulan ya 𐔌՞. .՞𐦯</div>
+  </div>
+
+  <div class="keypad" id="keypad">
+    <div class="key" data-key="1">1</div>
+    <div class="key" data-key="2">2</div>
+    <div class="key" data-key="3">3</div>
+    <div class="key" data-key="4">4</div>
+    <div class="key" data-key="5">5</div>
+    <div class="key" data-key="6">6</div>
+    <div class="key" data-key="7">7</div>
+    <div class="key" data-key="8">8</div>
+    <div class="key" data-key="9">9</div>
+    <div class="key" data-key="delete">♡</div>
+    <div class="key" data-key="0">0</div>
+    <div class="key" data-key="back">⌫</div>
+  </div>
+</div>
+<div class="stage">
+  <div class="card">
+    <div class="page-dots" id="pageDots"></div>
+
+    <div class="pages" id="pages">
+
+    <!-- cover -->
+      <div class="page active" data-page="0">
+        <div class="eyebrow">Surat kecil untuk yang berulang tahun</div>
+        <h1 class="title">Papa</h1>
+        <p class="subtitle font-script"> Papa helloo!happy birthday<br><br>
+          semoga hari ini dipenuhi kebahagiaan, dan banyak senyuman<br><br> ૮꒰ ˶• ༝ •˶꒱ა ♡ <br><br>
+          Another year older, but somehow still best as ever.
+          Anyway, I hope this year brings you more good things, more money,
+          more random happiness, and way less stress <br><br>
+          Makasih ya udah jadi sosok Papa yang baik, Semoga tahun ini jadi tahun yang paling seru buat Papa.
+          and maybe spoil me a little too hehe >ᴗ<</p>
+
+        <div class="photo-frame" id="photoFrame" onclick="this.classList.toggle('flipped')">
+          <div class="photo-inner">
+            <div class="photo-front">
+              <img src="foto-abang.jpg" alt="" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="photo-fallback" style="display:none;">taruh foto✦</div>
+            </div>
+            <div class="photo-back">no big words, no fancy reasons, 
+just a photo I wanted you to have </div>
+          </div>
+        </div>
+        <div class="photo-caption">(ketuk foto, ada sesuatunya lohya)</div>
+      </div>
+
+      <!-- PAGE 2: UCAPAN -->
+      <div class="page" data-page="1">
+        <div class="eyebrow">Untuk Papa</div>
+        <h1 class="title" style="font-size:1.8rem;">Ucapan Kecil</h1>
+        <p class="subtitle font-script">
+          Happy birthday, Papa <br><br>
+
+Akhirnya nambah umur lagi yaaa, cieee makin tua 😭 tapi gapapa, tua di umur doang,
+papa still look young kok, masih baby face🤏🏻. Semoga di umur yang makin TUA ini,
+segala rencana Papa dimudahkan, satu-satu hal yang Papa usahakan bisa menemukan jalannya,
+dan semua doa yang selama ini mungkin cuma di simpan sendiri, pelan-pelan bisa dikabulkan sama Allah. Aamiin ya<br><br> 
+
+Semoga rezekinya makin lancar, makin luas, dan datang dari arah yang nggak pernah Papa sangka-sangka.
+Sehatnya juga, jangan sering sakit, jangan gampang capek, jangan terlalu sering maksa diri sendiri,
+dan jangan lupa istirahat kalau memang udah waktunya istirahat ya.
+Semoga tahun ini Papa lebih banyak ketawa daripada stressnya, lebih banyak bahagia daripada kecewanya,
+lebih banyak “akhirnya kesampaian” daripada “yaudah gapapa”. Semoga hal-hal baik datang ke Papa satu per satu,
+bahkan dari hal-hal kecil yang mungkin awalnya nggak di sadari. ✨<br><br>
+
+Makasih ya, udah jadi orang yang baik. Makasih karena selama ini udah jadi seseorang yang bisa diandelkan, 
+tempat merasa aman, dan seseorang yang keberadaannya selalu punya arti sendiri.
+Mungkin anak anaknya nggak selalu bilang atau nunjukin semuanya, tapi kami beneran bersyukur bisa kenal dan punya Papa.<br><br>
+Semoga di umur yang baru ini Papa makin sayang sama diri sendiri, makin yakin sama pilihan-pilihan Papa,
+dan makin dekat sama semua hal yang selama ini udah di perjuangkan. Jangan terlalu keras sama diri sendiri. <br><br>
+ 
+Andddd lastly… semoga tahun ini jadi salah satu tahun terbaik. Tahun yang isinya banyak cerita baru,
+pengalaman baru, pencapaian baru, dan tentunya banyak momen yang bikin senyum sampai lupa kalau umur udah nambah sejebrot
+<br><br> Happy birthday once again! 🎂💗
+Semoga panjang umur, sehat selalu, bahagia terus, rezekinya nggak ada habisnya, dan semua yang Papa semogakan bisa segera jadi kenyataan.
+<br><br>
+Stay being the best,
+we love you, Banyak.<br><br>
+Now go enjoy your day. Jangan lupa senyum yang banyak hari ini 🫶🏻✨
+        </p>
+      </div>
+      <!-- PAGE 3: TIUP LILIN + WISH -->
+      <div class="page" data-page="2">
+        <div class="eyebrow">Terakhir</div>
+        <h1 class="title" style="font-size:1.8rem;">Bikin Wishnya</h1>
+
+        <div class="cake-zone">
+          <div class="cake-visual">
+            <span class="candle-stick" onclick="blowCandle(event)">
+              <span class="flame" id="flame"></span>
+            </span>
+          </div>
+          <div class="cake-tier"></div>
+          <div class="cake-caption">tiup lilinnya, pencet maksudnya</div>
+        </div>
+
+        <div class="secret-msg" id="secretMsg">
+          Wish-nya udah dikabulin (semoga). Makin sukses, makin bahagia,
+          dan jangan lupa traktir ya
+        </div>
+
+        <div class="signature font-script">— ur kiddo </div>
+      </div>
+
+    </div>
+
+    <div class="page-nav">
+      <div class="nav-btn" id="prevBtn" onclick="goPage(-1)">‹</div>
+      <div class="nav-label" id="pageLabel"></div>
+      <div class="nav-btn" id="nextBtn" onclick="goPage(1)">›</div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ LYRICS PANEL (Spotify-style) ============ -->
+<div class="lyrics-panel" id="lyricsPanel"></div>
+
+<!-- ============ SPOTIFY-STYLE PLAYER ============ -->
+<div class="player-bar">
+  <div class="player-art">
+    <img id="playerArtImg" src="" alt="" style="display:none;" onerror="this.style.display='none';" onload="this.style.display='block';">
+  </div>
+  <div class="player-info">
+    <div class="player-title" id="playerTitle">Happy Birthday, Papa</div>
+    <div class="player-artist" id="playerArtist">sayang Papa</div>
+    <div class="player-progress"><div class="player-progress-fill" id="progressFill"></div></div>
+    <div class="player-meta-row"><span id="timeCurrent">0:00</span><span id="timeTotal">4:26</span></div>
+  </div>
+  <div class="player-controls">
+    <button class="player-btn like-btn" id="likeBtn" onclick="toggleLike()" aria-label="Suka">
+      <svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 21s-6.7-4.35-9.3-8.1C.8 10.2 1.4 6.7 4.4 5.1c2.3-1.2 4.9-.4 6.3 1.5.4.5.9.5 1.3 0 1.4-1.9 4-2.7 6.3-1.5 3 1.6 3.6 5.1 1.7 7.8C18.7 16.65 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+    <button class="player-btn play-pause" id="playBtn" onclick="toggleMusic()" aria-label="Putar">
+      <svg id="playIcon" width="16" height="16" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+      <svg id="pauseIcon" width="16" height="16" viewBox="0 0 24 24" style="display:none;"><path d="M6 5h4v14H6zM14 5h4v14h-4z" fill="currentColor"/></svg>
+    </button>
+    <button class="player-btn" onclick="burstConfetti()" aria-label="Efek">
+      <svg width="18" height="18" viewBox="0 0 24 24"><path d="M18 8A6 6 0 1 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+  </div>
+</div>
+
+<script>
+  /* ============ ganti kode & petunjuk kunci di sini ============ */
+  const CORRECT_CODE = "1812";
+  const LOCK_HINT_DEFAULT = "masukkan kode untuk bukanya, tanggal lalu bulan yaa";
+  const LOCK_HINT_WRONG = "kodenya belum pas, coba lagi";
+  /* =============================================================== */
+  const SONG_SRC   = "hindiaa.mp3";                 // contoh: "lagu.mp3"
+  const SONG_TITLE = "Berdansalah, Karir ini tak ada artinya";       // ganti judul lagu asli
+  const SONG_ARTIST = "Hindia";   // ganti nama penyanyi asli
+  const SONG_ART   = "foto-lagu.jpg";   // foto cover player
+  const LYRICS = [
+    { time: 0,  text: "..." },
+    { time: 5,  text: "..." },
+    { time: 7,  text: "..." },
+    { time: 9,  text: "..." },
+    { time: 15,  text: "..." },
+    { time: 19,  text: "Besok, coba kau izin pulang cepat" },
+    { time: 23, text: "Bilang saja siapa sedang sakit" },
+    { time: 27, text: "Lusa, coba izin terlambat" },
+    { time: 30, text: "Bilang saja kau celaka sedikitt" },
+    { time: 34,  text: "Habiskan cutimu sebelum resign" },
+    { time: 38, text: "I know you're scared but it's totally fine" },
+    { time: 42, text: "Kar'na kau bukan mesin assembly line" },
+    { time: 46, text: "Lihat promo liburan, babe, that's a sign" },
+    { time: 50,  text: "Oh, kar'na ku tahu" },
+    { time: 53, text: "Kalimat itu ada di ujung mulutmu" },
+    { time: 58, text: "Oh, kar'na kau tahu" },
+    { time: 60, text: "Tak mau lakukan itu seumur hidupmu" },
+    { time: 65,  text: "Lakukan apa yang kau mau sekarang" },
+    { time: 69,  text: "Saat hatimu bergerak, jangan kau larang" },
+    { time: 72, text: "Hidup ini tak ada artinya" },
+    { time: 76, text: "Maka kau bebas mengarang maknanya seorang" }
+  ];
+  /* =================================================================== */
+
+  // ---------- ambient falling petals ----------
+  for(let i=0;i<16;i++){
+    const el = document.createElement('div');
+    el.className='petal';
+    el.style.left = Math.random()*100+'vw';
+    el.style.animationDuration = (9+Math.random()*10)+'s';
+    el.style.animationDelay = (Math.random()*10)+'s';
+    el.style.transform = `scale(${0.7+Math.random()*0.8})`;
+    document.body.appendChild(el);
+  }
+
+  // ---------- numeric lock ----------
+  let enteredCode = "";
+  const dots = document.querySelectorAll('.lock-dot');
+  const lockDotsWrap = document.getElementById('lockDots');
+  const lockHint = document.getElementById('lockHint');
+
+  document.getElementById('keypad').addEventListener('click', (e)=>{
+    const key = e.target.closest('.key');
+    if(!key || key.classList.contains('empty')) return;
+    const val = key.dataset.key;
+    if(val === 'back'){
+      enteredCode = enteredCode.slice(0,-1);
+    } else if(enteredCode.length < 4){
+      enteredCode += val;
+    }
+    updateDots();
+    if(enteredCode.length === 4){
+      setTimeout(checkCode, 150);
+    }
+  });
+
+  function updateDots(){
+    dots.forEach((d,i)=> d.classList.toggle('filled', i < enteredCode.length));
+  }
+
+  function checkCode(){
+    if(enteredCode === CORRECT_CODE){
+      document.getElementById('lockScreen').classList.add('unlocked');
+      setTimeout(()=>{ document.getElementById('lockScreen').style.display='none'; }, 850);
+      // langsung coba puter lagu di sini karena ini masih dalam alur
+      // klik pengguna, jadi browser mengizinkan autoplay dengan suara
+      startMusic();
+    } else {
+      lockHint.textContent = LOCK_HINT_WRONG;
+      lockDotsWrap.classList.add('shake');
+      setTimeout(()=>{
+        lockDotsWrap.classList.remove('shake');
+        enteredCode = "";
+        updateDots();
+        lockHint.textContent = LOCK_HINT_DEFAULT;
+      }, 500);
+    }
+  }
+
+  // ---------- multi-page card navigation ----------
+  const pageEls = Array.from(document.querySelectorAll('.page'));
+  const totalPages = pageEls.length;
+  let currentPage = 0;
+  const pageDotsWrap = document.getElementById('pageDots');
+  pageEls.forEach((_,i)=>{
+    const d = document.createElement('div');
+    d.className = 'page-dot' + (i===0 ? ' active' : '');
+    pageDotsWrap.appendChild(d);
+  });
+  const pageDotEls = Array.from(pageDotsWrap.children);
+  const pageNames = ["Hemlooo, geser aja","ucapan","tiup lilin"];
+
+  function renderPage(){
+    pageEls.forEach((p,i)=> p.classList.toggle('active', i===currentPage));
+    pageDotEls.forEach((d,i)=> d.classList.toggle('active', i===currentPage));
+    document.getElementById('prevBtn').disabled = currentPage===0;
+    document.getElementById('nextBtn').disabled = currentPage===totalPages-1;
+    document.getElementById('pageLabel').textContent = pageNames[currentPage] || '';
+  }
+
+  function goPage(dir){
+    const next = currentPage + dir;
+    if(next < 0 || next >= totalPages) return;
+    currentPage = next;
+    renderPage();
+  }
+
+  renderPage();
+
+  // ---------- candle blow ----------
+  function blowCandle(e){
+    e.stopPropagation();
+    const flame = document.getElementById('flame');
+    if(flame.classList.contains('out')) return;
+    flame.classList.add('out');
+    document.getElementById('secretMsg').classList.add('show');
+    burstConfetti();
+  }
+
+  function burstConfetti(){
+    for(let i=0;i<22;i++){
+      const p = document.createElement('span');
+      p.className='spark';
+      const angle = Math.random()*Math.PI*2;
+      const dist = 100+Math.random()*170;
+      p.style.setProperty('--dx', Math.cos(angle)*dist+'px');
+      p.style.setProperty('--dy', Math.sin(angle)*dist - 70 +'px');
+      p.style.setProperty('--rot', (Math.random()*360)+'deg');
+      p.style.left = (44+Math.random()*12)+'vw';
+      document.body.appendChild(p);
+      setTimeout(()=>p.remove(), 1200);
+    }
+  }
+
+  function toggleLike(){
+    document.getElementById('likeBtn').classList.toggle('liked');
+  }
+
+  // ---------- music: pakai SONG_SRC asli kalau diisi, kalau tidak fallback ke nada sintesis ----------
+  let audioCtx = null;
+  let isPlaying = false;
+  let playToken = 0;
+  let progressTimer = null;
+  let useRealAudio = !!SONG_SRC;
+
+  const bgAudio = document.getElementById('bgAudio');
+  const progressFill = document.getElementById('progressFill');
+  const lyricsPanel = document.getElementById('lyricsPanel');
+
+  // isi info player dari konfigurasi
+  document.getElementById('playerTitle').textContent = SONG_TITLE;
+  document.getElementById('playerArtist').textContent = SONG_ARTIST;
+  const artImg = document.getElementById('playerArtImg');
+  artImg.src = SONG_ART;
+
+  // render baris-baris lirik ke panel
+  LYRICS.forEach((line, i)=>{
+    const el = document.createElement('div');
+    el.className = 'lyrics-line';
+    el.id = 'lyric-'+i;
+    el.textContent = line.text;
+    lyricsPanel.appendChild(el);
+  });
+
+  function formatTime(sec){
+    if(!isFinite(sec) || sec < 0) sec = 0;
+    const m = Math.floor(sec/60);
+    const s = Math.floor(sec%60).toString().padStart(2,'0');
+    return m+':'+s;
+  }
+
+  function updateActiveLyric(currentTime){
+    let activeIdx = -1;
+    for(let i=0;i<LYRICS.length;i++){
+      if(currentTime >= LYRICS[i].time) activeIdx = i;
+    }
+    LYRICS.forEach((_,i)=>{
+      const el = document.getElementById('lyric-'+i);
+      el.classList.toggle('active', i===activeIdx);
+    });
+    if(activeIdx >= 0){
+      const activeEl = document.getElementById('lyric-'+activeIdx);
+      lyricsPanel.scrollTo({
+        top: activeEl.offsetTop - (lyricsPanel.clientHeight - activeEl.offsetHeight) / 2,
+        behavior: 'smooth'
+      });
+    }
+  }
+
+  if(SONG_SRC){ bgAudio.src = SONG_SRC; }
+
+  bgAudio.addEventListener('error', ()=>{ useRealAudio = false; });
+
+  bgAudio.addEventListener('loadedmetadata', ()=>{
+    document.getElementById('timeTotal').textContent = formatTime(bgAudio.duration);
+  });
+
+  bgAudio.addEventListener('timeupdate', ()=>{
+    if(!useRealAudio || !bgAudio.duration) return;
+    const pct = (bgAudio.currentTime / bgAudio.duration) * 100;
+    progressFill.style.width = pct+'%';
+    document.getElementById('timeCurrent').textContent = formatTime(bgAudio.currentTime);
+    updateActiveLyric(bgAudio.currentTime);
+  });
+
+  const NOTE = {G4:392.00, A4:440.00, B4:493.88, C5:523.25, D5:587.33, E5:659.25, F5:698.46, G5:783.99};
+  const tune = [
+    [NOTE.G4,0.75],[NOTE.G4,0.25],[NOTE.A4,1],[NOTE.G4,1],[NOTE.C5,1],[NOTE.B4,2],
+    [NOTE.G4,0.75],[NOTE.G4,0.25],[NOTE.A4,1],[NOTE.G4,1],[NOTE.D5,1],[NOTE.C5,2],
+    [NOTE.G4,0.75],[NOTE.G4,0.25],[NOTE.G5,1],[NOTE.E5,1],[NOTE.C5,1],[NOTE.B4,1],[NOTE.A4,2],
+    [NOTE.F5,0.75],[NOTE.F5,0.25],[NOTE.E5,1],[NOTE.C5,1],[NOTE.D5,1],[NOTE.C5,2]
+  ];
+  const BEAT_MS = 340;
+  const TOTAL_BEATS = tune.reduce((s,[,b])=>s+b, 0);
+  const TOTAL_MS = TOTAL_BEATS*BEAT_MS;
+
+  function playTune(token){
+    if(!isPlaying || token !== playToken) return;
+    let t = audioCtx.currentTime + 0.05;
+    tune.forEach(([freq,beats])=>{
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(0.18, t+0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + beats*BEAT_MS/1000*0.9);
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start(t);
+      osc.stop(t + beats*BEAT_MS/1000);
+      t += beats*BEAT_MS/1000;
+    });
+
+    const startTime = performance.now();
+    clearInterval(progressTimer);
+    progressTimer = setInterval(()=>{
+      const elapsed = performance.now() - startTime;
+      const pct = Math.min(100, (elapsed/TOTAL_MS)*100);
+      progressFill.style.width = pct+'%';
+      if(elapsed >= TOTAL_MS) clearInterval(progressTimer);
+    }, 100);
+
+    setTimeout(()=>playTune(token), TOTAL_MS + 400);
+  }
+
+  function toggleMusic(){
+    if(isPlaying){ pauseMusic(); } else { startMusic(); }
+  }
+
+  function startMusic(){
+    if(isPlaying) return;
+    const playIcon = document.getElementById('playIcon');
+    const pauseIcon = document.getElementById('pauseIcon');
+    isPlaying = true;
+    playToken++;
+    playIcon.style.display='none';
+    pauseIcon.style.display='block';
+    lyricsPanel.style.display = 'block';
+
+    if(useRealAudio){
+      bgAudio.play().catch(()=>{
+        // browser nolak autoplay (belum ada interaksi) -> tetap
+        // tampilkan tombol play biar user tinggal tap sendiri
+        isPlaying = false;
+        playIcon.style.display='block';
+        pauseIcon.style.display='none';
+        lyricsPanel.style.display = 'none';
+      });
+    } else {
+      startSynthTune();
+    }
+  }
+
+  function pauseMusic(){
+    const playIcon = document.getElementById('playIcon');
+    const pauseIcon = document.getElementById('pauseIcon');
+    isPlaying = false;
+    playToken++;
+    clearInterval(progressTimer);
+    if(useRealAudio) bgAudio.pause();
+    playIcon.style.display='block';
+    pauseIcon.style.display='none';
+    lyricsPanel.style.display = 'none';
+  }
+
+  function startSynthTune(){
+    if(!audioCtx){ audioCtx = new (window.AudioContext||window.webkitAudioContext)(); }
+    if(audioCtx.state === 'suspended') audioCtx.resume();
+    playTune(playToken);
+  }
+</script>
+</body>
+</html>
